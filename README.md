@@ -1,39 +1,25 @@
-# Espressif 32: development platform for [PlatformIO](https://platformio.org)
+# platform-espressif32
 
-[![Build Status](https://github.com/platformio/platform-espressif32/workflows/Examples/badge.svg)](https://github.com/platformio/platform-espressif32/actions)
+[Schematik](https://www.schematik.io)'s fork of [platformio/platform-espressif32](https://github.com/platformio/platform-espressif32) for Espressif ESP32 development in PlatformIO, adding board manifests for the **Schematik SSK1 ESP32-S3** and **Schematik Micro** on branch `add-schematik-boards` ([platformio/platform-espressif32#1801](https://github.com/platformio/platform-espressif32/pull/1801)).
 
-ESP32 is a series of low-cost, low-power system on a chip microcontrollers with integrated Wi-Fi and Bluetooth. ESP32 integrates an antenna switch, RF balun, power amplifier, low-noise receive amplifier, filters, and power management modules.
+## Usage
 
-* [Home](https://registry.platformio.org/platforms/platformio/espressif32) (home page in the PlatformIO Registry)
-* [Documentation](https://docs.platformio.org/page/platforms/espressif32.html) (advanced usage, packages, boards, frameworks, etc.)
-
-# Usage
-
-1. [Install PlatformIO](https://platformio.org)
-2. Create PlatformIO project and configure a platform option in [platformio.ini](https://docs.platformio.org/page/projectconf.html) file:
-
-## Stable version
-
-See `platform` [documentation](https://docs.platformio.org/en/latest/projectconf/sections/env/options/platform/platform.html#projectconf-env-platform) for details.
+Install [PlatformIO](https://platformio.org) and point `platformio.ini` at the Schematik boards branch:
 
 ```ini
-[env:stable]
-; recommended to pin to a version, see https://github.com/platformio/platform-espressif32/releases
-; platform = espressif32 @ ^6.0.1
-platform = espressif32
-board = ...
-...
+[env:schematik_ssk1_esp32s3]
+platform = https://github.com/schematik-engineering/platform-espressif32.git#add-schematik-boards
+board = schematik_ssk1_esp32s3
+framework = arduino
 ```
 
-## Development version
+For the Schematik Micro, set `board = schematik_micro`.
 
-```ini
-[env:development]
-platform = https://github.com/platformio/platform-espressif32.git
-board = ...
-...
-```
+Full PlatformIO Espressif 32 documentation: [docs.platformio.org/page/platforms/espressif32.html](https://docs.platformio.org/page/platforms/espressif32.html).
 
-# Configuration
+## Links
 
-Please navigate to [documentation](https://docs.platformio.org/page/platforms/espressif32.html).
+- [Schematik](https://www.schematik.io)
+- [YouTube (@schematik-workshop)](https://www.youtube.com/@schematik-workshop)
+- Upstream: [platformio/platform-espressif32](https://github.com/platformio/platform-espressif32)
+- License: [LICENSE](LICENSE)
